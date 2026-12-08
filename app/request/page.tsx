@@ -1,0 +1,1 @@
+import {Enquiry} from '../components';import {types} from '../data';export default async function Request({searchParams}:{searchParams:Promise<{type?:string}>}){const {type}=await searchParams;return <section className="section"><h1>Private consultation</h1><Enquiry kind={types.includes(type||'')?type:'Vehicle information'}/></section>}
